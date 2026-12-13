@@ -32,6 +32,20 @@ LUXZRO combines premium fashion branding with custom e-commerce functionality, i
 - Custom order confirmation page
 - Responsive desktop, tablet, and mobile layouts
 
+  ## Project Showcase
+
+### Storefront & Product Catalog
+
+![LUXZRO Storefront and Catalog](luxzro-m-kashan-post-02-storefront-catalog-1600x1200.png)
+
+### Advanced E-Commerce Functionality
+
+![LUXZRO Advanced Functionality](luxzro-m-kashan-post-03-ecommerce-functionality-1600x1200.png)
+
+### Seamless Shopping & Checkout Experience
+
+![LUXZRO Checkout Experience](luxzro-m-kashan-post-04-checkout-experience-1600x1200.png)
+
 ## Live Website
 
 [Visit LUXZRO Apparel](https://luxzro.com/)
